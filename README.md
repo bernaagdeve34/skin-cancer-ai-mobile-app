@@ -1,6 +1,6 @@
 # Skin Cancer AI Mobile App
 
-Bu proje, cilt kanserinin erken teşhisi için geliştirilmiş yapay zekâ destekli bir mobil uygulama sistemidir.
+Bu proje, TÜBİTAK 2209-A tarafından desteklenen ve cilt kanserinin erken teşhisi amacıyla geliştirilen yapay zekâ destekli bir mobil uygulama sistemidir.
 
 ## 📄 Proje Hakkında
 
